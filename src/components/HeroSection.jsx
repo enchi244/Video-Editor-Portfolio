@@ -6,7 +6,7 @@ export default function HeroSection() {
   const hero = portfolioData.hero;
 
   return (
-    <div style={{ position: 'relative', width: '100%', height: '80vh', backgroundColor: 'var(--bg-dark)', overflow: 'hidden' }}>
+    <div style={{ position: 'relative', width: '100%', height: '80vh', paddingTop: '80px', backgroundColor: 'var(--bg-dark)', overflow: 'hidden' }}>
       
       {/* The CSS Gradient that blends the video into the dark background */}
       <div className="hero-gradient-overlay" style={{ zIndex: 10 }}></div>
@@ -50,7 +50,7 @@ export default function HeroSection() {
         /* --- STATE 2: ACTIVE VIDEO (Unmuted Autoplay) --- */
         <div style={{ width: '100%', height: '100%', position: 'relative', zIndex: 5 }}>
           <iframe 
-            src={hero.videoUrl ? `${hero.videoUrl}?autoplay=1` : ""} 
+            src={hero.videoUrl ? `${hero.videoUrl}?autoplay=1&controls=1` : ""}
             title={hero.title}
             style={{ width: '100%', height: '100%', border: 'none', objectFit: 'cover' }}
             allow="autoplay; fullscreen"

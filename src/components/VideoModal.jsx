@@ -60,7 +60,7 @@ export default function VideoModal({ video, onClose }) {
         boxShadow: '0 20px 50px rgba(0,0,0,0.5)'
       }}>
         <iframe 
-          src={video.videoUrl ? `${video.videoUrl}?autoplay=1` : ""} 
+          src={`https://www.youtube.com/embed/${video.youtubeId}?autoplay=1&controls=1`}
           title={video.brand}
           style={{ width: '100%', height: '100%', border: 'none' }}
           allow="autoplay; fullscreen"

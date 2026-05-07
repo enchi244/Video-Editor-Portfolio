@@ -1,6 +1,6 @@
 import { useState, useRef } from 'react';
 
-export default function VideoCard({ video }) {
+export default function VideoCard({ video, onPlay }) {
   const [isHovered, setIsHovered] = useState(false);
   const timeoutRef = useRef(null);
 
@@ -52,7 +52,8 @@ export default function VideoCard({ video }) {
       {/* 2. Silent Auto-Play Video (Triggers on Hover) */}
       {isHovered && (
         <iframe 
-          src={`${video.videoUrl}?autoplay=1&muted=1&controls=0&loop=1`} 
+          // Hover preview iframe
+          src={`https://www.youtube.com/embed/${video.youtubeId}?autoplay=1&mute=1&controls=0&loop=1&playlist=${video.youtubeId}`}
           title={video.brand}
           style={{ 
             width: '100%', 
