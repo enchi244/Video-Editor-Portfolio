@@ -1,0 +1,63 @@
+{
+  "hero": {
+    "title": "Medical VSL",
+    "description": "High-converting Direct Response trial edit featuring ElevenLabs AI voiceover and hook-body-CTA structure.",
+    "videoUrl": "https://www.youtube.com/embed/iZ9ZhQL9w0E?si=ypDjVB62FWAvs1QI",
+    "thumbnailUrl": "/assets/hero-thumb.png"
+  },
+  "categories": [
+    {
+      "id": "high-conversion",
+      "title": "High-Conversion Brand Ads",
+      "videos": [
+        {
+          "id": "ulora-01",
+          "brand": "Ulora Health & Wellness",
+          "description": "Direct response utilizing fast-paced B-roll and dynamic zoom-ins.",
+          "videoUrl": "https://player.vimeo.com/video/1190197603?title=0&amp",
+          "thumbnailUrl": "/assets/ulora-thumb.png"
+        },
+        {
+          "id": "leafylink-01",
+          "brand": "LeafyLink",
+          "description": "High-quality storefront advertising and local area showcase.",
+          "videoUrl": "",
+          "thumbnailUrl": "/assets/leafylink-thumb.jpg"
+        }
+      ]
+    },
+    {
+      "id": "affiliate-scaling",
+      "title": "Affiliate & Volume Scaling",
+      "videos": [
+        {
+          "id": "sephora-ulta-campaign",
+          "brand": "Sephora & Ulta",
+          "description": "Native UGC ads driving affiliate traffic for $750 gift card campaigns.",
+          "videoUrl": "",
+          "thumbnailUrl": "/assets/sephora-thumb.jpg"
+        },
+        {
+          "id": "tjmaxx-campaign",
+          "brand": "TJMaxx",
+          "description": "Bypassing ad-fatigue for $100 promotional offers across a 15-account network.",
+          "videoUrl": "",
+          "thumbnailUrl": "/assets/tjmaxx-thumb.jpg"
+        }
+      ]
+    },
+    {
+      "id": "organic-growth",
+      "title": "Organic Audience Growth",
+      "videos": [
+        {
+          "id": "dremo-anime-1",
+          "brand": "DREMO",
+          "description": "Beat-synced, frame-by-frame precision editing. 300k+ organic views.",
+          "videoUrl": "",
+          "thumbnailUrl": "/assets/dremo-thumb.jpg"
+        }
+      ]
+    }
+  ]
+}
